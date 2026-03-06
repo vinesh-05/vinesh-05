@@ -1,3 +1,3 @@
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical)
+![GitHub Stats](https://streak-stats.demolab.com?user=vinesh-05&theme=default&hide_border=true)
